@@ -120,11 +120,19 @@ with nothing left to answer.
 
 ## The skill
 
-The runnable version, a [Claude Code](https://claude.com/claude-code) skill, is in
-[`SKILL.md`](./SKILL.md). Drop it at `~/.claude/skills/dialectic/SKILL.md` and call it with
-`/dialectic` (or "정반합"). It's deliberately heavier than a quick utility — several model calls per
-round, several rounds — so it pays off on genuinely high-stakes convergence, not everyday edits. Reach
-for it when a single model's blind spots actually worry you; skip it when they don't.
+The runnable version is a [Claude Code](https://claude.com/claude-code) skill
+([`SKILL.md`](./SKILL.md)). **Paste this to Claude Code:**
+
+> Install the dialectic skill:
+> `git clone --single-branch --depth 1 https://github.com/beingcognitive/unprimed-dialectic.git ~/.claude/skills/dialectic`
+
+Then call it with **`/dialectic`** (or "정반합"). Update later with
+`git -C ~/.claude/skills/dialectic pull`. (Already have a `dialectic` skill there? Clone somewhere
+else and copy `SKILL.md` into your skills dir instead.)
+
+It's deliberately heavier than a quick utility — several model calls per round, several rounds — so it
+pays off on genuinely high-stakes convergence, not everyday edits. Reach for it when a single model's
+blind spots actually worry you; skip it when they don't.
 
 ---
 
