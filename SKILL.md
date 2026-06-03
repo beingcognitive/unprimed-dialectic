@@ -49,6 +49,8 @@ State the expected round count to the user up front.
    your rationale (same base model as you, but isolated context and a different review *axis*).
    Give the two **different review axes, not different tones** — e.g. A = adversarial correctness;
    B = simplicity / over-engineering, or a risk axis the artifact needs (security / data-loss / ops / cost).
+   Match each axis to the reviewer's **comparative advantage** — in particular, route *checkable/factual*
+   claims to the web-search-capable reviewer (codex), and *judgment/taste/argument* axes to the other.
 
    Reviewer prompt (stable, neutral):
    > Critique this draft for correctness, missing constraints, hidden assumptions, edge cases,
@@ -110,7 +112,11 @@ Self-bias: <one way this synthesis could be wrong; if plausible, re-open the las
    never because the draft "feels done" (the classic confirmation-bias tell).
 3. **Judge novelty against the draft's content, not the reviewer's wording.**
 4. **Independence is earned, not assumed.** If both reviewers are effectively the same model, agreement
-   proves little; diversify model / axis / evidence, and keep reviewer B's context truly isolated.
+   proves little; diversify model / axis / evidence. **Verify** reviewer B's isolation — some harnesses
+   spawn a subagent that inherits the whole conversation regardless of what you nominally pass it (observed
+   with Claude Code's Agent tool: a "fresh" reviewer cited an unrelated detail from earlier in the session).
+   Probe for it. If B can't be isolated, it is *fresh reasoning + a different axis*, not context-independent —
+   your real independence then rests on the different-model reviewer (A).
 5. **Privacy preflight.** Reviewers (especially `/codex` → OpenAI) see whatever you send. Redact secrets,
    credentials, PII, and proprietary context **from the draft itself**; scoping file reads isn't enough.
    "Complete draft" means complete w.r.t. the *sanitized* draft — replace decision-relevant redactions with
