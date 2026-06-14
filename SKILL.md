@@ -27,7 +27,8 @@ plan, pause for the user's answer** before starting rounds; otherwise state your
 Show v0 — that's round 1's thesis.
 
 ## Right-size
-**Always two independent reviewers per round** — that pair is the method's load-bearing minimum. What
+**Always two independent reviewers per round** — that pair is the method's load-bearing minimum (round 1
+adds two *blind* co-designers on top; see "Each round"). What
 you right-size is the *expected round count* and whether to add a **third** domain/human reviewer, not
 the core two:
 - Small or already-mature artifact → often hits the two-clean-round minimum in ~2–3 rounds.
@@ -60,10 +61,25 @@ State the expected round count to the user up front.
    > rewrite the draft. If it's solid, say so.
 3. **Synthesize** into the per-round ledger (below); the revised draft becomes next round's thesis.
 
+### Round 1 only — blind co-design pass
+Critics handed v0 reason *inside* its framing, so they structurally can't catch the deepest blind spot — a
+wrong *approach*. To reach it, **in round 1 only** add two **blind** dispatches alongside the two critics
+(same independence pairing: one model-independent, one fresh subagent), handed **only the problem statement +
+settled constraints, never v0**: *"Propose your own approach; assume no solution exists yet."* All four run in
+parallel, each blind to the others. (R1 ⇒ four dispatches; from R2 on, revert to the standard two reviewers.)
+- **Metabolize each blind solution as a *divergence finding*, not a thing to merge:** "an independent reviewer,
+  blind to v0, chose X where v0 chose Y." Feed that divergence through the normal synthesis (adjudicate by
+  evidence, don't average). **Never merge whole alternative designs wholesale** — that's exactly where the
+  orchestrator's bias to protect its own v0 wins, the loop's weakest link. A divergence that exposes v0 as
+  wrong-framed is just an accepted finding that revises the draft heavily; no special restart or recount.
+- **Convergence of the blind solutions toward v0 does NOT by itself make the round clean or reset the
+  clean-round counter** (same logic as a re-run, below). "They independently agreed with me" is real comfort
+  but a confirmation-bias exit if it ends the loop.
+
 ### Per-round ledger (fill literally)
 ```
 Round N
-finding | source(A/B) | verdict(accept/reject) | one-line reason
+finding | source(A/B, or A-blind/B-blind in R1) | verdict(accept/reject) | one-line reason
 ...
 Disagreements (only if any): claim A | claim B | deciding evidence/mechanism | resolution | confidence | needs-empirical?
 Accepted this round: <n>   (the round is CLEAN iff 0)

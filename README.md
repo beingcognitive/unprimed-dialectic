@@ -63,6 +63,17 @@ kind of independence you actually have; diversify what you can — model, review
 source — and route each reviewer to its edge (checkable facts to one that can search; taste and
 argument to a fresh critical reader).
 
+There's a third move the same logic implies, and it surfaced while extending the method. Every
+reviewer above sees your draft first, so every critique reasons *inside* its framing. That finds bugs
+in your approach; it can't easily catch your *approach* being wrong. So spend the first round's
+independence on **generation, not just critique**: hand a blind reviewer only the problem and the
+constraints — never the draft — and ask for its own approach. Where its solution diverges from yours
+is the highest-signal thing the round produces; it's precisely the framing assumption a draft-anchored
+critic would have taken for granted. Treat that divergence as a *finding to adjudicate*, not a design
+to merge — the instant you start merging whole rival solutions, the synthesizer's bias toward its own
+draft (next section) quietly does the choosing. One round of this is enough; do it every round and the
+draft never stops re-diverging long enough to converge.
+
 ## 3. The synthesizer is the weakest link — so audit it
 
 Notice who does the work: *you* write the draft, *you* pick the reviewers, *you* decide which
