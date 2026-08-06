@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Moved:** this skill now lives in the [beingcognitive/skills](https://github.com/beingcognitive/skills) monorepo (as [`dialectic`](https://github.com/beingcognitive/skills/tree/main/dialectic)), alongside my other Claude Code skills. This repo is archived; the essay below remains as published.
+
 # The Unprimed Dialectic
 
 *Hardening a decision with AI reviewers that don't know what you want.*
